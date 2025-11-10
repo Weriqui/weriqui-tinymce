@@ -1,0 +1,43 @@
+{
+	"name": "@weriqui/tinymce-wrapper",
+	"version": "1.0.0",
+	"description": "TinyMCE wrapper library for easy integration",
+	"main": "dist/index.js",
+	"module": "dist/index.esm.js",
+	"types": "dist/index.d.ts",
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"build": "npm run build:cjs && npm run build:esm",
+		"build:cjs": "echo 'CommonJS build'",
+		"build:esm": "echo 'ESM build'",
+		"prepublishOnly": "npm run build"
+	},
+	"keywords": [
+		"tinymce",
+		"wysiwyg",
+		"editor",
+		"rich-text",
+		"html-editor"
+	],
+	"author": "Seu Nome <seu@email.com>",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/seu-usuario/seu-repositorio.git"
+	},
+	"bugs": {
+		"url": "https://github.com/seu-usuario/seu-repositorio/issues"
+	},
+	"homepage": "https://github.com/seu-usuario/seu-repositorio#readme",
+	"dependencies": {
+		"tinymce": "^8.2.1"
+	},
+	"devDependencies": {},
+	"publishConfig": {
+		"access": "public"
+	}
+}

@@ -1,0 +1,22 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      tinymce:
+        specifier: ^8.2.1
+        version: 8.2.1
+
+packages:
+
+  tinymce@8.2.1:
+    resolution: {integrity: sha512-gbZJH91f91jLfD39juLt/oiAMoaxwTquJMJZR0A1uzcOVrddo8hI/2Y+Uji0/vPudmbDxatnmfIG/9/j3KzP0g==}
+
+snapshots:
+
+  tinymce@8.2.1: {}

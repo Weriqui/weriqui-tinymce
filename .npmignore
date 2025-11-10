@@ -1,0 +1,20 @@
+# Arquivos e diretórios que não devem ser publicados no npm
+node_modules/
+src/
+*.log
+.DS_Store
+.env
+.git/
+.gitignore
+.vscode/
+coverage/
+test/
+tests/
+*.test.js
+*.spec.js
+.eslintrc*
+.prettierrc*
+tsconfig.json
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
